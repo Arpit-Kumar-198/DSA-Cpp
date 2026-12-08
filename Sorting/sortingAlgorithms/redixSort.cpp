@@ -44,7 +44,6 @@ void redixSort(int a[], int n)
 }
 int main()
 {
-    // T.C. = O(n)
     int n;
     cin >> n;
     int a[n];
@@ -54,3 +53,14 @@ int main()
     for(int i = 0; i < n; i++) cout << a[i] << " ";
     return 0;
 }
+
+/* 
+        Time Complexity:
+        Worst Case = O(kn)
+        Best Case = O(kn)
+        where k is the number of digits in largest element 
+
+        Space Complexity: O(n)
+
+        Stable but not Inplace sorting 
+*/

@@ -46,8 +46,6 @@ void mergeSort(int a[], int l, int r) {
 }
 
 int main() {
-    // T.C. = O(n*logn)
-    //S.C. = O(n1+n2) = O(n)
     int n;
     cout << "Enter the number of elements: ";
     cin >> n;
@@ -63,4 +61,13 @@ int main() {
     cout << endl;
 
     return 0;
+
+     /* 
+        Time Complexity:
+        Worst Case = O(n*logn)
+        Best Case = O(n*logn)
+
+        Space Complexity = O(n) + O(logn) = O(n)
+        Not Inplace Sorting 
+   */
 }

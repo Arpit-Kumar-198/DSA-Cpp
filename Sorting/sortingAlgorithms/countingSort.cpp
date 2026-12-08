@@ -2,8 +2,6 @@
 using namespace std;
 int main()
 {
-    // counting sort is stable but not inplace(inplace means sorting in same array)
-    // T.C. = O(n)
     int n;
     cin >> n;
     int a[n];
@@ -38,3 +36,13 @@ int main()
       cout << a[i] << " ";
     }
 }
+/*
+
+  Time Complexity:
+  Worst Case = O(n)
+  Best Case = O(n)
+
+  Space Complexity = O(n+k)
+  where k is the range of values in array 
+
+*/

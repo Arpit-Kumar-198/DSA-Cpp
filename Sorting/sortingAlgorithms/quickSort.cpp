@@ -39,3 +39,18 @@ int main()
     for(int i = 0; i < n; i++) cout << a[i] << " ";
     return 0;
 }
+
+/* 
+        Time Complexity:
+        Worst Case = O(n*logn)
+        Best Case = O(n^2)
+
+        Space Complexity:
+
+        - Average case: O(log n) – recursion stack.
+        - Best case: O(log n).
+        - Worst case: O(n) – when partitions are highly unbalanced.
+        - Inplace Sorting (Because no extra memory is used explicitely)
+
+        To avoid worst we can choose the pivot element randomly 
+*/
