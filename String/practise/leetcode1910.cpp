@@ -8,3 +8,9 @@ class Solution {
         }
     };
     
+    /*
+        string s = "hello world";
+
+        cout << s.find("world");  // 6
+        cout << s.find("xyz");    // string::npos
+    */

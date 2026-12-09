@@ -21,8 +21,8 @@ In-place: Yes
 Space Complexity: O(1)
 
 4. Algorithm: Merge Sort
-Best Case Time Complexity: O(n log n)
-Worst Case Time Complexity: O(n log n)
+Best Case Time Complexity: O(n*logn)
+Worst Case Time Complexity: O(n*logn)
 Stable: Yes
 In-place: No
 Space Complexity: O(n)
@@ -42,8 +42,17 @@ In-place: No
 Space Complexity: O(n + k)
 
 7. Algorithm: Quick Sort
-Best Case Time Complexity: O(n log n)
+Best Case Time Complexity: O(n*logn)
 Worst Case Time Complexity: O(n²)
 Stable: Yes
 In-place: Yes
 Space Complexity: O(log n)
+
+8. Algorithm: Heap Sort
+Best Case Time Complexity: O(n*logn)
+Worst Case Time Complexity: O(n*logn)
+Stable: No
+In-place: Yes
+Space Complexity: O(log n)
+
+Remember: There is no universally fastest sorting algorithm. The best choice depends on the input data.
