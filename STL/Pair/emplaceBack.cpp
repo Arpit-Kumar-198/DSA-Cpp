@@ -14,9 +14,6 @@ int main(){
 
 
 
-   // so push back make an object in memory then copy or move our object there
+   // so emplace back create an object in its own memory then insert object into the vector
 
-
-
-   // brooo exactly 🔥🔥 You're absolutely right , emplace_back() is like directly calling a constructor inside the container.
 }

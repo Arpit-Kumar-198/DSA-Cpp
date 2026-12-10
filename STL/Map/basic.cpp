@@ -24,5 +24,5 @@ int main(){
 
     cout << m.size() << "   ,   " << m.empty() << endl;
     // all values print in sorted order (sorted order of keys)
-    // ifyou try to write m["tv"] = 3000; it will override the key "tv" , it will not create a new key
+    // if you try to write m["tv"] = 3000; it will override the key "tv" , it will not create a new key
 }
