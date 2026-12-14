@@ -4,6 +4,7 @@ using namespace std;
 int main(){
     vector<int> v;
     vector<int>::iterator it;
+    // An iterator is like a pointer that helps us access elements of a container (vector, set, map, etc.).
     v.push_back(10);
     v.push_back(20);
     v.push_back(30);
