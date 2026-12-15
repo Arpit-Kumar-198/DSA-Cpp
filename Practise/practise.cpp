@@ -2,38 +2,41 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-long long doubleMarked(string s, int n) {
-    int lastH = -1, lastV = -1;
-    char lastHdir = '-', lastVdir = '-';
 
-    long long trez = 0;
-
-    for (int i = 0; i < n; i++) {
-        char tp = s[i];
-
-        if (tp == 'L' || tp == 'R') {
-
-            if (lastH > lastV && lastHdir != tp) {
-                trez += lastH - lastV;
-            }
-
-            lastH = i;
-            lastHdir = tp;
+void suitablePair(int n, vector<long long>& arr){
+    if(n == 2){
+        if(arr[0] == arr[1]){
+            cout << 1 << endl;
+            return;
         }
-        else {
-
-            if (lastV > lastH && lastVdir != tp) {
-                trez += lastV - lastH;
-            }
-
-            lastV = i;
-            lastVdir = tp;
+        else{
+            cout << 0 << endl;
+            return;
         }
     }
 
-    return trez;
-}
+    long long ans = 0;
 
+    for (int i = 0; i < n - 1; i++){
+        for (int j = i + 2; j < n; )
+        {
+            if(arr[j] == arr[i]){
+                ans++;
+                break;
+            }
+            else{
+                if(arr[j] == arr[j-1]){
+                    ans++;
+                    break;
+                }
+                else
+                    j++;
+            }
+        }
+    }
+    cout << ans << endl;
+    return;
+}
 int main() {
     int t;
     cin >> t;
@@ -42,10 +45,12 @@ int main() {
         int n;
         cin >> n;
 
-        string s;
-        cin >> s;
+        vector<long long> arr(n);
 
-        cout << doubleMarked(s, n) << endl;
+        for (int i = 0; i < n; i++)
+            cin >> arr[i];
+
+        suitablePair(n, arr);
     }
 
     return 0;

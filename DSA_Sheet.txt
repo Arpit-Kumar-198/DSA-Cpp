@@ -1,0 +1,535 @@
+Phase 1 – Foundations
+
+1. Arrays & 2D Arrays
+
+Foundation
+
+LC	Problem
+1	Two Sum ✅
+26	Remove Duplicates from Sorted Array ✅
+27	Remove Element ✅
+53	Maximum Subarray
+88	Merge Sorted Array
+118	Pascal's Triangle
+189	Rotate Array
+238	Product of Array Except Self
+268	Missing Number
+287	Find the Duplicate Number
+442	Find All Duplicates in an Array
+485	Max Consecutive Ones
+560	Subarray Sum Equals K
+169	Majority Element
+
+2D Arrays / Matrix
+
+LC	Problem
+48	Rotate Image
+54	Spiral Matrix
+59	Spiral Matrix II
+73	Set Matrix Zeroes
+74	Search a 2D Matrix
+240	Search a 2D Matrix II
+289	Game of Life
+
+2. Strings
+
+Foundation
+
+LC	Problem
+14	Longest Common Prefix
+28	Find the Index of the First Occurrence in a String
+58	Length of Last Word
+125	Valid Palindrome
+151	Reverse Words in a String
+242	Valid Anagram
+345	Reverse Vowels of a String
+443	String Compression
+5	Longest Palindromic Substring
+647	Palindromic Substrings
+
+3. Maps, Sets & Hashing
+
+These are related topics, so learn them together.
+
+Important variations: Frequency counting, duplicate detection, lookup optimization, grouping and prefix hashing.
+
+LC	Problem
+1	Two Sum
+49	Group Anagrams
+128	Longest Consecutive Sequence
+202	Happy Number
+205	Isomorphic Strings
+217	Contains Duplicate
+219	Contains Duplicate II
+290	Word Pattern
+347	Top K Frequent Elements
+451	Sort Characters By Frequency
+525	Contiguous Array
+
+Phase 2 – Array problem-solving patterns
+
+4. Searching & Binary Search
+
+Don't just learn normal binary search. Learn its important variations.
+
+Basic binary search
+
+LC	Problem
+704	Binary Search
+35	Search Insert Position
+34	Find First and Last Position of Element in Sorted Array
+69	Sqrt(x)
+367	Valid Perfect Square
+
+Rotated arrays and search variations
+
+LC	Problem
+33	Search in Rotated Sorted Array
+81	Search in Rotated Sorted Array II
+153	Find Minimum in Rotated Sorted Array
+162	Find Peak Element
+540	Single Element in a Sorted Array
+
+Binary search on answer
+
+LC	Problem
+875	Koko Eating Bananas
+1011	Capacity To Ship Packages Within D Days
+1482	Minimum Number of Days to Make m Bouquets
+410	Split Array Largest Sum
+774	Minimize Max Distance to Gas Station
+
+5. Sorting
+
+Important variations: Comparison sorting, custom sorting, cyclic sort, merge sort and interval sorting.
+
+LC	Problem
+75	Sort Colors
+56	Merge Intervals
+57	Insert Interval
+148	Sort List
+179	Largest Number
+912	Sort an Array
+1122	Relative Sort Array
+1636	Sort Array by Increasing Frequency
+
+6. Two Pointers
+
+Important variations: Opposite direction, same direction, sorted arrays, pair finding and three pointers.
+
+LC	Problem
+167	Two Sum II
+11	Container With Most Water
+15	3Sum
+16	3Sum Closest
+18	4Sum
+26	Remove Duplicates from Sorted Array
+42	Trapping Rain Water
+75	Sort Colors
+125	Valid Palindrome
+283	Move Zeroes
+844	Backspace String Compare
+881	Boats to Save People
+
+7. Slow & Fast Pointers
+
+Important variations: Cycle detection, finding middle, cycle entry, duplicate detection.
+
+LC	Problem
+141	Linked List Cycle
+142	Linked List Cycle II
+876	Middle of the Linked List
+202	Happy Number
+287	Find the Duplicate Number
+234	Palindrome Linked List
+
+8. Prefix Sum & XOR
+
+This is especially important because you have already practised prefix sum and prefix XOR.
+
+Prefix sum
+
+LC	Problem
+303	Range Sum Query – Immutable
+560	Subarray Sum Equals K
+724	Find Pivot Index
+525	Contiguous Array
+974	Subarray Sums Divisible by K
+523	Continuous Subarray Sum
+238	Product of Array Except Self
+1314	Matrix Block Sum
+
+Prefix XOR
+
+LC	Problem
+1310	XOR Queries of a Subarray
+1442	Count Triplets That Can Form Two Arrays of Equal XOR
+2588	Count the Number of Beautiful Subarrays
+1829	Maximum XOR for Each Query
+
+9. Sliding Window – Fixed & Variable
+
+High priority
+
+This is one of the most important patterns. I've included the major variations rather than just basic window problems.
+
+A. Fixed-size window
+
+LC	Problem
+643	Maximum Average Subarray I
+1456	Maximum Number of Vowels in a Substring of Given Length
+1343	Number of Sub-arrays of Size K and Average Greater Than or Equal to Threshold
+567	Permutation in String
+438	Find All Anagrams in a String
+2461	Maximum Sum of Distinct Subarrays With Length K
+
+B. Variable-size window – Longest valid window
+
+LC	Problem
+3	Longest Substring Without Repeating Characters
+1004	Max Consecutive Ones III
+424	Longest Repeating Character Replacement
+904	Fruit Into Baskets
+1493	Longest Subarray of 1's After Deleting One Element
+
+C. Variable-size window – Minimum valid window
+
+LC	Problem
+209	Minimum Size Subarray Sum
+76	Minimum Window Substring
+
+D. Counting subarrays / At Most K trick
+
+LC	Problem
+713	Subarray Product Less Than K
+930	Binary Subarrays With Sum
+1248	Count Number of Nice Subarrays
+1358	Number of Substrings Containing All Three Characters
+992	Subarrays with K Different Integers
+
+E. Advanced sliding window
+
+LC	Problem
+239	Sliding Window Maximum
+220	Contains Duplicate III
+
+Mastery target: Understand fixed window, variable window, frequency maps, longest/shortest valid windows, At Most K, Exactly K, counting subarrays and deque-based maximum.
+
+Phase 3 – Linear data structures
+
+10. Linked List
+Important variations: Reversal, middle, cycles, merging, deletion, rearrangement.
+
+LC	Problem
+206	Reverse Linked List
+21	Merge Two Sorted Lists
+19	Remove Nth Node From End of List
+141	Linked List Cycle
+142	Linked List Cycle II
+143	Reorder List
+234	Palindrome Linked List
+2	Add Two Numbers
+24	Swap Nodes in Pairs
+25	Reverse Nodes in k-Group
+138	Copy List with Random Pointer
+148	Sort List
+
+11. Stack
+Important variations: Basic stack, matching brackets, monotonic stack, next greater/smaller element and expression evaluation.
+
+LC	Problem
+20	Valid Parentheses
+155	Min Stack
+150	Evaluate Reverse Polish Notation
+739	Daily Temperatures
+496	Next Greater Element I
+503	Next Greater Element II
+84	Largest Rectangle in Histogram
+85	Maximal Rectangle
+901	Online Stock Span
+402	Remove K Digits
+394	Decode String
+224	Basic Calculator
+
+12. Queue & Deque
+Important variations: Queue simulation, circular queue, deque, monotonic deque.
+
+LC	Problem
+933	Number of Recent Calls
+622	Design Circular Queue
+641	Design Circular Deque
+239	Sliding Window Maximum
+1438	Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit
+862	Shortest Subarray with Sum at Least K
+649	Dota2 Senate
+
+Phase 4 – Core problem-solving techniques
+
+13. Bit Manipulation
+You should understand AND, OR, XOR, NOT, left shift, right shift, bit masks, set/unset/toggle and counting set bits.
+
+LC	Problem
+136	Single Number
+137	Single Number II
+190	Reverse Bits
+191	Number of 1 Bits
+201	Bitwise AND of Numbers Range
+231	Power of Two
+268	Missing Number
+338	Counting Bits
+260	Single Number III
+78	Subsets
+90	Subsets II
+421	Maximum XOR of Two Numbers in an Array
+
+14. Recursion & Backtracking
+Important variations: Subsets, subsequences, permutations, combinations, choose/not choose, grid exploration and constraint-based search.
+
+Basic recursion and subsets
+
+LC	Problem
+78	Subsets
+90	Subsets II
+77	Combinations
+46	Permutations
+47	Permutations II
+
+Combination and target problems
+
+LC	Problem
+39	Combination Sum
+40	Combination Sum II
+216	Combination Sum III
+17	Letter Combinations of a Phone Number
+22	Generate Parentheses
+
+Advanced backtracking
+
+LC	Problem
+79	Word Search
+131	Palindrome Partitioning
+51	N-Queens
+37	Sudoku Solver
+93	Restore IP Addresses
+
+15. Greedy
+Important variations: Local optimal choice, sorting-based greedy, intervals, jump problems and scheduling.
+
+LC	Problem
+55	Jump Game
+45	Jump Game II
+121	Best Time to Buy and Sell Stock
+122	Best Time to Buy and Sell Stock II
+134	Gas Station
+435	Non-overlapping Intervals
+452	Minimum Number of Arrows to Burst Balloons
+455	Assign Cookies
+763	Partition Labels
+1029	Two City Scheduling
+406	Queue Reconstruction by Height
+630	Course Schedule III
+
+Phase 5 – Advanced data structures
+
+16. Heap & Priority Queue
+Important variations: Min heap, max heap, Top K, K-way merge, two heaps and streaming median.
+
+LC	Problem
+215	Kth Largest Element in an Array
+347	Top K Frequent Elements
+703	Kth Largest Element in a Stream
+295	Find Median from Data Stream
+23	Merge k Sorted Lists
+373	Find K Pairs with Smallest Sums
+378	Kth Smallest Element in a Sorted Matrix
+692	Top K Frequent Words
+767	Reorganize String
+502	IPO
+
+17. Trees
+Important variations: DFS, BFS, recursive traversal, iterative traversal, height, depth, path problems and tree construction.
+
+Basic traversal
+
+LC	Problem
+144	Binary Tree Preorder Traversal
+94	Binary Tree Inorder Traversal
+145	Binary Tree Postorder Traversal
+102	Binary Tree Level Order Traversal
+104	Maximum Depth of Binary Tree
+226	Invert Binary Tree
+100	Same Tree
+101	Symmetric Tree
+
+Intermediate and advanced
+
+LC	Problem
+98	Validate Binary Search Tree
+105	Construct Binary Tree from Preorder and Inorder Traversal
+106	Construct Binary Tree from Inorder and Postorder Traversal
+110	Balanced Binary Tree
+112	Path Sum
+113	Path Sum II
+124	Binary Tree Maximum Path Sum
+199	Binary Tree Right Side View
+236	Lowest Common Ancestor of a Binary Tree
+543	Diameter of Binary Tree
+662	Maximum Width of Binary Tree
+863	All Nodes Distance K in Binary Tree
+
+18. Binary Search Tree (BST)
+Learn the BST property, insertion, deletion, searching, inorder traversal and range queries.
+
+LC	Problem
+700	Search in a BST
+701	Insert into a BST
+450	Delete Node in a BST
+98	Validate BST
+230	Kth Smallest Element in a BST
+235	Lowest Common Ancestor of a BST
+173	Binary Search Tree Iterator
+99	Recover Binary Search Tree
+108	Convert Sorted Array to BST
+
+19. Tries
+Important variations: Prefix search, word search, dictionary implementation and XOR trie.
+
+LC	Problem
+208	Implement Trie (Prefix Tree)
+211	Design Add and Search Words Data Structure
+212	Word Search II
+648	Replace Words
+421	Maximum XOR of Two Numbers in an Array
+
+Phase 6 – Advanced algorithms
+
+20. Dynamic Programming (DP)
+This is a large topic. Don't try to learn all DP patterns together.
+
+Follow this order:
+
+1. 1D DP
+2. Climbing stairs and Fibonacci patterns
+3. House robber patterns
+4. Grid / 2D DP
+5. Knapsack
+6. Subsequence DP
+7. Longest Common Subsequence
+8. LIS
+9. String DP
+10. Interval DP
+
+A. Basic / 1D DP
+
+LC	Problem
+70	Climbing Stairs
+509	Fibonacci Number
+746	Min Cost Climbing Stairs
+198	House Robber
+213	House Robber II
+91	Decode Ways
+322	Coin Change
+279	Perfect Squares
+
+B. Grid / 2D DP
+
+LC	Problem
+62	Unique Paths
+63	Unique Paths II
+64	Minimum Path Sum
+120	Triangle
+931	Minimum Falling Path Sum
+
+C. Knapsack and subset DP
+
+LC	Problem
+416	Partition Equal Subset Sum
+494	Target Sum
+518	Coin Change II
+1049	Last Stone Weight II
+
+D. Subsequences / LIS
+
+LC	Problem
+300	Longest Increasing Subsequence
+673	Number of Longest Increasing Subsequence
+1143	Longest Common Subsequence
+1035	Uncrossed Lines
+516	Longest Palindromic Subsequence
+72	Edit Distance
+
+E. Advanced DP
+
+LC	Problem
+139	Word Break
+140	Word Break II
+312	Burst Balloons
+647	Palindromic Substrings
+115	Distinct Subsequences
+10	Regular Expression Matching
+32	Longest Valid Parentheses
+221	Maximal Square
+329	Longest Increasing Path in a Matrix
+
+21. Graphs
+Graphs are another huge topic. Learn them in this order:
+
+1. Graph representation: adjacency list and matrix.
+2. BFS and DFS.
+3. Connected components.
+4. Cycle detection.
+5. Topological sorting.
+6. Bipartite graphs.
+7. Shortest paths.
+8. Disjoint Set Union (DSU).
+9. Minimum Spanning Tree.
+
+A. BFS and DFS
+
+LC	Problem
+200	Number of Islands
+695	Max Area of Island
+733	Flood Fill
+994	Rotting Oranges
+130	Surrounded Regions
+417	Pacific Atlantic Water Flow
+1091	Shortest Path in Binary Matrix
+
+B. Cycle detection and topological sorting
+
+LC	Problem
+207	Course Schedule
+210	Course Schedule II
+802	Find Eventual Safe States
+785	Is Graph Bipartite?
+886	Possible Bipartition
+269	Alien Dictionary
+
+C. Shortest path algorithms
+
+LC	Problem
+743	Network Delay Time
+787	Cheapest Flights Within K Stops
+1514	Path with Maximum Probability
+1334	Find the City With the Smallest Number of Neighbors at a Threshold Distance
+
+D. DSU and Minimum Spanning Tree
+
+LC	Problem
+547	Number of Provinces
+684	Redundant Connection
+721	Accounts Merge
+1319	Number of Operations to Make Network Connected
+1584	Min Cost to Connect All Points
+
+22. Segment Tree
+Keep this for last. First understand range queries, point updates, prefix sums and Fenwick trees.
+
+Important variations: Build, query, update, range sum, range minimum/maximum and lazy propagation.
+
+LC	Problem
+307	Range Sum Query – Mutable
+315	Count of Smaller Numbers After Self
+327	Count of Range Sum
+699	Falling Squares
+850	Rectangle Area II

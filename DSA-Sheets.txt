@@ -1,8 +1,0 @@
-CP sheet : 
-https://takeuforward.org/interview-experience/strivers-cp-sheet/?utm_source=youtube&utm_medium=striver&utm_campaign=yt_video
-
-Pattern DSA sheet :
-https://learnyard.com/practice/dsa
-
-Algomaster
-https://algomaster.io/practice/dsa-patterns
