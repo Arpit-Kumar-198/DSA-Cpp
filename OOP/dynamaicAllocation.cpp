@@ -44,20 +44,11 @@ public:
     }
 };
 
-student fun(student a, student b)
-{
-    if(a.getpercentage() > b.getpercentage()) return a;
-    else return b;
-}
-
-int add(student a, student b)
-{
-   return a.getpercentage()+b.getpercentage();
-}
 int main()
 {
-    student *arpit = new student;   // Here memory is allocated at runtime
-    student shiavni;                // Here memory is allocated at compile time
+    student *arpit = new student();   // Here memory is allocated at runtime
+    // student *arpit = new student;     // Valid
+    student shiavni; // Here memory is allocated at compile time
 
     (*arpit).setname("Arpit");
     (*arpit).setrollNo(46);
@@ -68,7 +59,5 @@ int main()
     cout << (*arpit).getbranch() << endl;
     cout << arpit->getrollNo() << endl;
     cout << arpit->getpercentage() << endl;
-
-
 
 }

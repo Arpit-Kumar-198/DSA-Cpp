@@ -8,44 +8,45 @@ LC	Problem
 1	Two Sum ✅
 26	Remove Duplicates from Sorted Array ✅
 27	Remove Element ✅
-53	Maximum Subarray
-88	Merge Sorted Array
-118	Pascal's Triangle
-189	Rotate Array
-238	Product of Array Except Self
-268	Missing Number
-287	Find the Duplicate Number
-442	Find All Duplicates in an Array
-485	Max Consecutive Ones
-560	Subarray Sum Equals K
-169	Majority Element
+53	Maximum Subarray ✅
+88	Merge Sorted Array ✅
+118	Pascal's Triangle ✅
+189	Rotate Array ✅
+238	Product of Array Except Self ✅
+268	Missing Number ✅
+287	Find the Duplicate Number ✅
+442	Find All Duplicates in an Array ✅
+485	Max Consecutive Ones ✅
+560	Subarray Sum Equals K ✅
+169	Majority Element ✅
 
 2D Arrays / Matrix
 
 LC	Problem
-48	Rotate Image
-54	Spiral Matrix
-59	Spiral Matrix II
-73	Set Matrix Zeroes
-74	Search a 2D Matrix
-240	Search a 2D Matrix II
-289	Game of Life
+48	Rotate Image ✅
+54	Spiral Matrix ✅
+59	Spiral Matrix II ✅
+885 Spiral Matrix III ✅
+73	Set Matrix Zeroes ✅
+74	Search a 2D Matrix ✅
+240	Search a 2D Matrix II ✅
+289	Game of Life ✅
 
 2. Strings
 
 Foundation
 
 LC	Problem
-14	Longest Common Prefix
-28	Find the Index of the First Occurrence in a String
-58	Length of Last Word
-125	Valid Palindrome
-151	Reverse Words in a String
-242	Valid Anagram
-345	Reverse Vowels of a String
-443	String Compression
-5	Longest Palindromic Substring
-647	Palindromic Substrings
+14	Longest Common Prefix ✅
+28	Find the Index of the First Occurrence in a String ✅
+58	Length of Last Word ✅
+125	Valid Palindrome ✅
+151	Reverse Words in a String ✅
+242	Valid Anagram ✅
+345	Reverse Vowels of a String ✅
+443	String Compression ✅
+5	Longest Palindromic Substring ✅
+647	Palindromic Substrings ✅
 
 3. Maps, Sets & Hashing
 
@@ -54,11 +55,11 @@ These are related topics, so learn them together.
 Important variations: Frequency counting, duplicate detection, lookup optimization, grouping and prefix hashing.
 
 LC	Problem
-1	Two Sum
-49	Group Anagrams
-128	Longest Consecutive Sequence
-202	Happy Number
-205	Isomorphic Strings
+1	Two Sum ✅
+49	Group Anagrams ✅
+128	Longest Consecutive Sequence ✅
+202	Happy Number ✅
+205	Isomorphic Strings ✅
 217	Contains Duplicate
 219	Contains Duplicate II
 290	Word Pattern

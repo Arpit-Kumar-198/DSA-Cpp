@@ -3,11 +3,11 @@ using namespace std;
 
 class A {
 private:
-    int a_ka_private; // Not accessible outside the class   , cant inherit
+    int a_ka_private; // Not accessible outside the class, cant inherit
 protected:
-    int a_ka_protected; // Accessible in derived classes or child class , can be inherit
+    int a_ka_protected; // Accessible in derived classes or child class, can be inherited
 public:
-    int a_ka_public; // Accessible everywhere   , can be inherit
+    int a_ka_public; // Accessible everywhere, can be inherit
 };
 
 class B : public A { // Public inheritance
@@ -16,7 +16,7 @@ public:
     void show()
     {
         a_ka_protected = 30;
-        cout << a_ka_protected << endl;
+        cout << "a_ka_protected: " << a_ka_protected << endl;
     }
 };
 
@@ -29,7 +29,7 @@ int main() {
     b.show();
     // Attempting to access private or protected members will result in errors:
     // b.a_ka_private = 20;  // ERROR: Not accessible
-    // b.a_ka_protected = 30; // ERROR: Not accessible from main()
+    // b.a_ka_protected = 30; // ERROR: Not accessible
 
     cout << "b.b_ka_public: " << b.b_ka_public << endl;
     cout << "b.a_ka_public: " << b.a_ka_public << endl;

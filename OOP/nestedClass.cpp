@@ -1,96 +1,43 @@
 #include<iostream>
 using namespace std;
-class skills
-{
+
+class Address {
 public:
-    string skill;
+    string city;
+    string state;
+    string country;
+    int pincode;
 };
 
-class student
-{
-private:
+class Person {
+public:
     string name;
-    string branch;
-    int rollNo;
-    int percentage;
-    skills tech;
-
-public:
-    // setter
-    void setname(string s){
-        name = s;
-    }
-    void setbranch(string s)
-    {
-        branch = s;
-    }
-    void setrollNo(int r)
-    {
-        rollNo = r;
-    }
-     void setpercentage(int p)
-    {
-        percentage = p;
-    }
-
-    void setskill(string s)
-    {
-        this->tech.skill = s;    // this-> is not necessary
-    }
-
-    // getter
-    string getname(){
-        return name;
-    }
-    string getbranch()
-    {
-        return branch;
-    }
-    int getrollNo()
-    {
-        return rollNo;
-    }
-    int getpercentage()
-    {
-        return percentage;
-    }
-
-    string getskill()
-    {
-        return tech.skill;
-    }
+    int age;
+    Address add;
+    // We can also do Address *add = new Address(); now add is a pointer not an object
 };
-
-student* highmarks(student* a, student* b)
-{
-    if(a->getpercentage() > b->getpercentage()) return a;
-    else return b;
-}
 
 int main()
 {
-    student* arpit = new student;   // Here memory is allocated at runtime
-    student* shivani = new student;
+    Person *p = new Person();
 
-    arpit->setname("Arpit");
-    arpit->setrollNo(46);
-    arpit->setbranch("CSE");
-    arpit->setpercentage(91);
+    p->name = "Manoj";
+    p->age = 25;
+    p->add.city = "Noida";  // We are using add.city becoz add is a object not a pointer
+    p->add.state = "UP";
+    p->add.country = "IND";
+    p->add.pincode = 201009;
 
-    arpit->setskill("DSA");
+    cout << p << endl;
+    cout << p->name << " " << p->add.city << endl;
 
-    shivani->setname("Shivani");
-    shivani->setrollNo(43);
-    shivani->setbranch("BCA");
-    shivani->setpercentage(73);
+    // delete is a C++ keyword used to release dynamically allocated memory.
+    
+    delete p;
 
-    shivani->setskill("WEBD");
+    // cout << p->name << endl;
 
-    student* temp = highmarks(arpit,shivani);
+    // A segmentation fault (segfault) happens when your program tries to access memory that it is not allowed to access.
 
-    cout << temp->getname() << " has high marks" << endl;
-
-    cout << arpit->getskill() << endl;
-    cout << shivani->getskill() << endl;
-
+    return 0;
 }

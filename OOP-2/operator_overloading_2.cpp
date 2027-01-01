@@ -26,9 +26,17 @@ int main()
 
     cout << a1.real << " + i" << a1.img << endl;
     cout << a2.real << " + i" << a2.img << endl;
+    
     complexNo a3 = a1+a2;       // a1 (calling object) and a2 (passed object)
     // internally a3 = a1.operator+(a2);
 
     cout << a3.real << " + i" << a3.img << endl;
     return 0;
 }
+
+/* 
+Operator overloading allows us to define how an operator behaves when used with our class objects.
+
+In simple words, we give a new meaning to an existing operator for our own class
+
+*/

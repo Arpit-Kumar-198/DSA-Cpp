@@ -2,7 +2,7 @@
 #include<typeinfo>
 using namespace std;
 class Area{
-    public:
+public:
  
     void area(float r){
         cout << 3.14 * r * r << endl;
@@ -16,6 +16,14 @@ class Area{
 };
 int main()
 {
+
+    Area circle;
+    Area rectangle;
+    Area square;
+
+    circle.area(1.0f);
+    rectangle.area(3, 5);
+    square.area(6);
 
     return 0;
 }

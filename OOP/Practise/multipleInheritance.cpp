@@ -1,54 +1,20 @@
-// Inheritance
 #include<iostream>
 using namespace std;
-class Gadi                 
-{
+class Person {
 public:
-    int milege;
-    int speed;
-    string company;
-    int same;
-    Gadi()
-    {
-        cout << "Gadi ka constructor" << endl;
-    }
+    static int count;
 };
 
-class bike : public virtual Gadi   
-{                             
-public:
-    int handle = 90;
-    int same;
-    bike()
-    {
-        cout << "Bike ka constructor" << endl;
-    }
-};
+int Person::count = 0;
 
-class car : public Gadi    
-{
-public:
-    int stearing;
-    car()
-    {
-        cout << "Car ka constructor" << endl;
-    }
-};
+int main() {
+    Person p1, p2;
 
-int main()
-{
+    p1.count = 10;
 
-    car maruti;
-    maruti.milege = 25;
-    maruti.speed  = 120;
-    maruti.company = "Maruti";
-    cout << maruti.milege << endl;
-    cout << maruti.speed << endl;
+    cout << p1.count << endl; // 10
+    cout << p2.count << endl; // 10
 
-    cout << maruti.company << endl;
-
-    cout << maruti.same << endl;
-    
-
-    return 0;
+    Person::count = 20;
+    cout << Person::count << endl; // 20
 }

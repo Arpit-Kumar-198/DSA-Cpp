@@ -2,6 +2,8 @@
 using namespace std;
 class student
 {
+    // Access specifiers -> public, protected, private
+
     public:     // by default it is private:
     string name;
     string branch;
@@ -20,10 +22,9 @@ int main()
     arpit.rollNo = 46;
     arpit.percentage = 91;
 
-    cout << arpit.name << endl;
+    arpit.displayName();
     cout << arpit.branch << endl;
     cout << arpit.rollNo << endl;
     cout << arpit.percentage << endl;
-    arpit.displayName();
     
 }

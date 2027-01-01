@@ -46,7 +46,7 @@ public:
 
 student fun(student a, student b)
 {
-    if(a.getpercentage() > b.getpercentage()) return a;
+    if (a.getpercentage() > b.getpercentage()) return a;
     else return b;
 }
 
